@@ -15,7 +15,7 @@ Giraffe::setProject('MY SITE NAME OR PRJECT NAME');
 Giraffe::setDeveloperEmails(
      'me@mailprovider.co.uk,my_partner@theirmailprovider.co.uk'
 );
-
+```
 **Put a route in place to get to an ajax controller**
 
 _Here is an example of how that ajax controller may look_
